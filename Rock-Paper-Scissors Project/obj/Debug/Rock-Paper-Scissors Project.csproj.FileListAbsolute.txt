@@ -1,0 +1,10 @@
+c:\users\bassem\documents\visual studio 2012\Projects\Rock-Paper-Scissors Project\Rock-Paper-Scissors Project\bin\Debug\Rock-Paper-Scissors Project.exe.config
+C:\Users\Bassem\documents\visual studio 2012\Projects\Rock-Paper-Scissors Project\Rock-Paper-Scissors Project\bin\Debug\Rock-Paper-Scissors Project.exe
+C:\Users\Bassem\documents\visual studio 2012\Projects\Rock-Paper-Scissors Project\Rock-Paper-Scissors Project\bin\Debug\Rock-Paper-Scissors Project.pdb
+C:\Users\Bassem\documents\visual studio 2012\Projects\Rock-Paper-Scissors Project\Rock-Paper-Scissors Project\obj\Debug\Rock-Paper-Scissors Project.csprojResolveAssemblyReference.cache
+C:\Users\Bassem\documents\visual studio 2012\Projects\Rock-Paper-Scissors Project\Rock-Paper-Scissors Project\obj\Debug\Rock_Paper_Scissors_Project.Form1.resources
+C:\Users\Bassem\documents\visual studio 2012\Projects\Rock-Paper-Scissors Project\Rock-Paper-Scissors Project\obj\Debug\Rock_Paper_Scissors_Project.Properties.Resources.resources
+C:\Users\Bassem\documents\visual studio 2012\Projects\Rock-Paper-Scissors Project\Rock-Paper-Scissors Project\obj\Debug\Rock-Paper-Scissors Project.csproj.GenerateResource.Cache
+C:\Users\Bassem\documents\visual studio 2012\Projects\Rock-Paper-Scissors Project\Rock-Paper-Scissors Project\obj\Debug\Rock-Paper-Scissors Project.exe
+C:\Users\Bassem\documents\visual studio 2012\Projects\Rock-Paper-Scissors Project\Rock-Paper-Scissors Project\obj\Debug\Rock-Paper-Scissors Project.pdb
+C:\Users\Bassem\documents\visual studio 2012\Projects\Rock-Paper-Scissors Project\Rock-Paper-Scissors Project\obj\Debug\Rock_Paper_Scissors_Project.Start_Rock_Paper_Scissor.resources
